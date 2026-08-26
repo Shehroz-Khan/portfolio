@@ -23,6 +23,22 @@ const projects = [
     borderColor: "hover:border-violet-500/30",
   },
   {
+    title: "Ad Performance Dashboard",
+    description:
+      "Built stakeholder-facing dashboards that consolidate Google Ads and Meta Ads performance into a single view. Surfaces spend, ROAS, and conversion trends with automated daily delivery, so stakeholders track campaign ROI without digging through platform UIs or spreadsheets.",
+    tags: ["Google Ads API", "Meta Ads API", "Dashboards", "Reporting"],
+    color: "from-lime-500/10 to-emerald-500/10",
+    borderColor: "hover:border-lime-500/30",
+  },
+  {
+    title: "Multi-Source Data Pipeline",
+    description:
+      "Engineered the ingestion layer behind the reporting dashboards. Handles scheduled pulls from external ad platform APIs, reconciles conflicting schemas and attribution windows across sources, and flags anomalies in spend or delivery before they reach stakeholder reports.",
+    tags: ["n8n", "ETL", "Data Integration", "Automation"],
+    color: "from-fuchsia-500/10 to-pink-500/10",
+    borderColor: "hover:border-fuchsia-500/30",
+  },
+  {
     title: "AI-Powered QA Plugin Ecosystem",
     description:
       "Developed a plugin ecosystem for AI coding assistants that supercharges QA workflows. Integrates browser automation, project management APIs, and custom skills for test pipelines and intelligent debugging.",
